@@ -68,7 +68,7 @@ npm run dev             # runs on http://localhost:5173
 ## Development Phases
 
 - ✅ **Phase 1** — Project setup, routing, navbar, sidebar, homepage, dark mode, auth API
-- 🔜 Phase 2 — Dashboard, study schedule, task management
+- ✅ Phase 2 — Dashboard, study schedule, task management
 - 🔜 Phase 3 — Notes, AI recommendations, analytics
 - 🔜 Phase 4 — Pomodoro, notifications, settings
 
